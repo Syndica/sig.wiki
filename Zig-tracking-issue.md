@@ -1,4 +1,4 @@
-This was copied over from #453, which is pretty stale, but it's a starting point.
+This was copied over from [#453](https://github.com/Syndica/sig/issues/), which is pretty stale, but it's a starting point.
 
 ---
 
