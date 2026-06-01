@@ -1,4 +1,8 @@
-  Overall we're very happy with using Zig. We've been following the latest major release when possible.
+This was copied over from #453, which is pretty stale, but it's a starting point.
+
+---
+
+Overall we're very happy with using Zig. We've been following the latest major release when possible.
  
 Some pain points, with some related issues linked:
   
